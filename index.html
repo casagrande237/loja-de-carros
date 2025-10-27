@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locadora de Carros</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Locadora de Carros</h1>
+    <nav>
+      <button onclick="showPage('home')">Home</button>
+      <button onclick="showPage('carros')">Carros Disponíveis</button>
+      <button onclick="showPage('clientes')">Clientes</button>
+      <button onclick="showPage('reservas')">Reservas</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Página inicial: Bem-vindo à locadora de carros -->
+    <section id="home" class="page active">
+      <h2>Bem-vindo à nossa Locadora de Carros!</h2>
+      <p>Aqui você pode alugar carros para qualquer ocasião. Confira os carros disponíveis, adicione clientes e faça sua reserva!</p>
+    </section>
+
+    <!-- Página de Carros Disponíveis -->
+    <section id="carros" class="page">
+      <h2>Carros Disponíveis</h2>
+      <ul id="carros-lista">
+        <!-- Os carros serão listados aqui -->
+      </ul>
+    </section>
+
+    <!-- Página de Clientes -->
+    <section id="clientes" class="page">
+      <h2>Clientes</h2>
+      <ul id="clientes-lista">
+        <!-- Os clientes serão listados aqui -->
+      </ul>
+    </section>
+
+    <!-- Página de Reservas -->
+    <section id="reservas" class="page">
+      <h2>Realizar Reserva</h2>
+      <form id="form-reserva">
+        <label for="carro">Escolha o carro:</label>
+        <select id="carro" required></select><br><br>
+
+        <label for="cliente">Escolha o cliente:</label>
+        <select id="cliente" required></select><br><br>
+
+        <label for="dias">Número de dias:</label>
+        <input type="number" id="dias" required min="1"><br><br>
+
+        <button type="submit">Reservar</button>
+      </form>
+
+      <h3>Reservas Ativas</h3>
+      <ul id="reservas-lista">
+        <!-- As reservas serão listadas aqui -->
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
